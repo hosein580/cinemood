@@ -1,0 +1,851 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="آرشیو ۱۲ فیلم نمونهٔ سینمود با امکان فیلتر CSS-only بر اساس پنج حال‌وهوا.">
+    <meta name="theme-color" content="#06070B">
+    <title>سینمود | آرشیو فیلم‌ها</title>
+    <link rel="preload" href="fonts/vazirmatn-variable.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <a class="skip-link" href="#main-content">پرش به محتوای اصلی</a>
+    <div class="ambient-glow-bg" aria-hidden="true"></div>
+
+    <header class="site-header">
+        <div class="container header-container">
+            <a href="index.html" class="logo" aria-label="سینمود، صفحه اصلی">
+                <img src="images/brand/cinemoodlogo1_result.webp" alt="لوگوی سینمود" class="logo-img" width="396"
+                    height="132">
+            </a>
+            <nav class="main-nav" aria-label="ناوبری اصلی">
+                <a href="index.html">صفحه اصلی</a>
+                <a href="movies.html" class="active" aria-current="page">آرشیو فیلم‌ها</a>
+                <a href="about.html">درباره ما</a>
+            </nav>
+        </div>
+    </header>
+    <main id="main-content" class="movies-main" tabindex="-1">
+        <div class="container">
+            <section class="movies-hero" aria-labelledby="movies-title">
+                <span class="hero-badge-lux"><span class="badge-pulse-dot" aria-hidden="true"></span> آرشیو آثار
+                    منتخب</span>
+                <h1 id="movies-title">فیلم متناسب با حال‌وهوایت را پیدا کن</h1>
+                <p>۱۲ عنوان منتخب از دادهٔ نمونه؛ یک حال‌وهوا را انتخاب کن تا فیلم‌های مرتبط نمایش داده شوند.</p>
+                <nav class="archive-mood-nav" aria-label="فیلتر فیلم‌ها بر اساس حال‌وهوا">
+                    <div class="mood-chips-row">
+                        <a id="filter-all" href="#filter-all" class="mood-chip mood-filter-link">همه آثار</a>
+                        <a id="filter-happy" href="#filter-happy" class="mood-chip mood-filter-link chip-happy"><span
+                                class="dot" aria-hidden="true"></span> پرانرژی و شاد</a>
+                        <a id="filter-sad" href="#filter-sad" class="mood-chip mood-filter-link chip-sad"><span
+                                class="dot" aria-hidden="true"></span> عمیق و احساسی</a>
+                        <a id="filter-angry" href="#filter-angry" class="mood-chip mood-filter-link chip-angry"><span
+                                class="dot" aria-hidden="true"></span> پرهیجان و چالش‌برانگیز</a>
+                        <a id="filter-surprise" href="#filter-surprise"
+                            class="mood-chip mood-filter-link chip-surprise"><span class="dot"
+                                aria-hidden="true"></span>
+                            غافلگیرکننده</a>
+                        <a id="filter-neutral" href="#filter-neutral"
+                            class="mood-chip mood-filter-link chip-neutral"><span class="dot" aria-hidden="true"></span>
+                            آرام و متعادل</a>
+                    </div>
+                </nav>
+            </section>
+
+            <section class="featured-spotlight-section" aria-labelledby="spotlight-title">
+                <div class="spotlight-card">
+                    <div class="spotlight-content">
+                        <span class="spotlight-tag">پیشنهاد ویژه</span>
+                        <h2 id="spotlight-title">میان‌ستاره‌ای (Interstellar)</h2>
+                        <div class="spotlight-meta">
+                            <span class="rating">⭐ امتیاز نمونه: ۸٫۷</span>
+                            <span class="year">۲۰۱۴</span>
+                            <span class="genre">درام • علمی‌تخیلی</span>
+                        </div>
+                        <p class="spotlight-desc">سفری در اعماق فضا و زمان برای نجات بشریت؛ گزینه‌ای برای تجربه‌ای ذهنی
+                            و شگفت‌انگیز.</p>
+                        <a href="#movie-interstellar" class="btn-primary">رفتن به کارت فیلم</a>
+                    </div>
+                    <a href="#movie-interstellar" class="spotlight-poster-link"
+                        aria-label="رفتن به کارت فیلم میان‌ستاره‌ای">
+                        <img src="images/posters/interstellar.webp" alt="پوستر فیلم میان‌ستاره‌ای" loading="lazy"
+                            width="500" height="750" decoding="async">
+                    </a>
+                </div>
+            </section>
+
+            <section id="movies-grid" class="movies-grid-section" aria-labelledby="archive-grid-title">
+                <div class="section-title-row">
+                    <div>
+                        <h2 id="archive-grid-title">منتخبی از آرشیو سینمود</h2>
+                        <p class="count-indicator">
+                            <span class="count-default">
+                                ۱۲ عنوان در مجموعهٔ نمونه
+                            </span>
+
+                            <span class="count-filter count-happy">
+                                ۵ فیلم با حال‌وهوای شاد
+                            </span>
+
+                            <span class="count-filter count-sad">
+                                ۶ فیلم با حال‌وهوای احساسی
+                            </span>
+
+                            <span class="count-filter count-angry">
+                                ۴ فیلم با حال‌وهوای پرهیجان
+                            </span>
+
+                            <span class="count-filter count-surprise">
+                                ۲ فیلم غافلگیرکننده
+                            </span>
+
+                            <span class="count-filter count-neutral">
+                                ۴ فیلم با حال‌وهوای متعادل
+                            </span>
+                        </p>
+                        <p class="rating-disclaimer">
+                            امتیازهای نمایش‌داده‌شده در این نسخه از دادهٔ نمونه گرفته شده‌اند
+                            و امتیاز زندهٔ IMDb یا سرویس دیگری نیستند.
+                        </p>
+                    </div>
+                </div>
+                <div class="movie-library">
+                    <p class="filter-help">برای بازگشت به فهرست کامل، گزینهٔ «همه آثار» را انتخاب کنید.</p>
+                    <div class="movies-grid">
+                        <article class="movie-card" id="movie-inception" data-movie-id="6" data-moods="surprise">
+                            <div class="movie-poster-container">
+                                <img src="images/posters/inception_result.webp" alt="پوستر فیلم تلقین (Inception)"
+                                    loading="lazy" width="500" height="750" decoding="async">
+                                <span class="movie-badge">
+                                    <span aria-hidden="true">⭐ </span>
+                                    ۸٫۸
+                                    <span class="visually-hidden"> از ۱۰؛ امتیاز نمونه</span>
+                                </span>
+                            </div>
+                            <div class="movie-info">
+                                <h3 class="movie-title-fa">تلقین</h3>
+                                <p class="movie-title-en" lang="en">Inception (2010)</p>
+                                <p class="movie-genres">علمی‌تخیلی • اکشن</p>
+
+                                <details class="movie-details">
+                                    <summary>اطلاعات فیلم</summary>
+
+                                    <dl class="movie-facts">
+                                        <div class="movie-fact">
+                                            <dt>کارگردان</dt>
+                                            <dd>کریستوفر نولان</dd>
+                                        </div>
+
+                                        <div class="movie-fact">
+                                            <dt>بازیگران</dt>
+                                            <dd>
+                                                لئوناردو دی‌کاپریو،
+                                                جوزف گوردون-لویت،
+                                                کن واتانابه
+                                            </dd>
+                                        </div>
+
+                                        <div class="movie-fact">
+                                            <dt>کشور تولید</dt>
+                                            <dd>آمریکا و بریتانیا</dd>
+                                        </div>
+
+                                        <div class="movie-fact">
+                                            <dt>مدت‌زمان</dt>
+                                            <dd>۱۴۸ دقیقه</dd>
+                                        </div>
+
+                                        <div class="movie-fact">
+                                            <dt>حال‌وهوا</dt>
+                                            <dd>غافلگیرکننده</dd>
+                                        </div>
+                                    </dl>
+                                    <div class="movie-synopsis">
+                                        <strong>خلاصهٔ داستان</strong>
+                                        <p>
+                                            دام کاب دزدی حرفه‌ای است که برای سرقت اطلاعات وارد رؤیاهای دیگران می‌شود.
+                                            این بار او و گروهش مأموریتی متفاوت می‌گیرند: به‌جای دزدیدن یک ایده،
+                                            باید ایده‌ای تازه را در ذهن فردی بکارند.
+                                        </p>
+                                    </div>
+                                </details>
+
+                            </div>
+                        </article>
+
+                        <article class="movie-card" id="movie-interstellar" data-movie-id="5"
+                            data-moods="surprise neutral">
+                            <div class="movie-poster-container">
+                                <img src="images/posters/interstellar.webp"
+                                    alt="پوستر فیلم میان‌ستاره‌ای (Interstellar)" loading="lazy" width="500"
+                                    height="750" decoding="async">
+                                <span class="movie-badge">
+                                    <span aria-hidden="true">⭐ </span>
+                                    ۸٫۷
+                                    <span class="visually-hidden"> از ۱۰؛ امتیاز نمونه</span>
+                                </span>
+                            </div>
+                            <div class="movie-info">
+                                <h3 class="movie-title-fa">میان‌ستاره‌ای</h3>
+                                <p class="movie-title-en" lang="en">Interstellar (2014)</p>
+                                <p class="movie-genres">علمی‌تخیلی • درام</p>
+                                <details class="movie-details">
+                                    <summary>اطلاعات فیلم</summary>
+
+                                    <dl class="movie-facts">
+                                        <div class="movie-fact">
+                                            <dt>کارگردان</dt>
+                                            <dd>کریستوفر نولان</dd>
+                                        </div>
+
+                                        <div class="movie-fact">
+                                            <dt>بازیگران</dt>
+                                            <dd>
+                                                متیو مک‌کانهی،
+                                                ان هتوی،
+                                                جسیکا چستین
+                                            </dd>
+                                        </div>
+
+                                        <div class="movie-fact">
+                                            <dt>کشور تولید</dt>
+                                            <dd>آمریکا و بریتانیا</dd>
+                                        </div>
+
+                                        <div class="movie-fact">
+                                            <dt>مدت‌زمان</dt>
+                                            <dd>۱۶۹ دقیقه</dd>
+                                        </div>
+
+                                        <div class="movie-fact">
+                                            <dt>حال‌وهوا</dt>
+                                            <dd>غافلگیرکننده، آرام و متعادل</dd>
+                                        </div>
+                                    </dl>
+                                    <div class="movie-synopsis">
+                                        <strong>خلاصهٔ داستان</strong>
+                                        <p>
+                                            زمین دیگر شرایط مناسبی برای ادامهٔ زندگی ندارد و کوپر، خلبان سابقی
+                                            که حالا کشاورز است، به مأموریتی فضایی می‌پیوندد. او باید در جست‌وجوی
+                                            آینده‌ای برای بشر، خانواده‌اش را ترک کند و به فراتر از مرزهای
+                                            شناخته‌شده سفر کند.
+                                        </p>
+                                    </div>
+                                </details>
+                            </div>
+                        </article>
+
+                        <article class="movie-card" id="movie-inside-out" data-movie-id="1" data-moods="happy sad">
+                            <div class="movie-poster-container">
+                                <img src="images/posters/inside-out_result.webp"
+                                    alt="پوستر فیلم درون و بیرون (Inside Out)" loading="lazy" width="500" height="750"
+                                    decoding="async">
+                                <span class="movie-badge">
+                                    <span aria-hidden="true">⭐ </span>
+                                    ۸٫۱
+                                    <span class="visually-hidden"> از ۱۰؛ امتیاز نمونه</span>
+                                </span>
+                            </div>
+                            <div class="movie-info">
+                                <h3 class="movie-title-fa">درون و بیرون</h3>
+                                <p class="movie-title-en" lang="en">Inside Out (2015)</p>
+                                <p class="movie-genres">پویانمایی • کمدی • درام</p>
+                                <details class="movie-details">
+                                    <summary>اطلاعات فیلم</summary>
+
+                                    <dl class="movie-facts">
+                                        <div class="movie-fact">
+                                            <dt>کارگردان</dt>
+                                            <dd>پیت داکتر</dd>
+                                        </div>
+
+                                        <div class="movie-fact">
+                                            <dt>بازیگران</dt>
+                                            <dd>امی پولر، فیلیس اسمیت، ریچارد کایند</dd>
+                                        </div>
+
+                                        <div class="movie-fact">
+                                            <dt>کشور تولید</dt>
+                                            <dd>آمریکا</dd>
+                                        </div>
+
+                                        <div class="movie-fact">
+                                            <dt>مدت‌زمان</dt>
+                                            <dd>۹۴ دقیقه</dd>
+                                        </div>
+
+                                        <div class="movie-fact">
+                                            <dt>حال‌وهوا</dt>
+                                            <dd>شاد، احساسی</dd>
+                                        </div>
+                                    </dl>
+                                    <div class="movie-synopsis">
+                                        <strong>خلاصهٔ داستان</strong>
+                                        <p>
+                                            رایلی همراه خانواده‌اش به شهری تازه نقل مکان می‌کند و با تغییرات بزرگی
+                                            در زندگی‌اش روبه‌رو می‌شود. در ذهن او، شادی، غم، ترس، خشم و انزجار
+                                            تلاش می‌کنند به او کمک کنند تا با خانه، مدرسه و محیط جدید کنار بیاید.
+                                        </p>
+                                    </div>
+                                </details>
+                            </div>
+                        </article>
+
+                        <article class="movie-card" id="movie-the-grand-budapest-hotel" data-movie-id="4"
+                            data-moods="happy neutral">
+                            <div class="movie-poster-container">
+                                <img src="images/posters/grand-budapest-hotel_result.webp"
+                                    alt="پوستر فیلم هتل بزرگ بوداپست (The Grand Budapest Hotel)" loading="lazy"
+                                    width="500" height="750" decoding="async">
+                                <span class="movie-badge">
+                                    <span aria-hidden="true">⭐ </span>
+                                    ۸٫۱
+                                    <span class="visually-hidden"> از ۱۰؛ امتیاز نمونه</span>
+                                </span>
+                            </div>
+                            <div class="movie-info">
+                                <h3 class="movie-title-fa">هتل بزرگ بوداپست</h3>
+                                <p class="movie-title-en" lang="en">The Grand Budapest Hotel (2014)</p>
+                                <p class="movie-genres">کمدی</p>
+                                <details class="movie-details">
+                                    <summary>اطلاعات فیلم</summary>
+
+                                    <dl class="movie-facts">
+                                        <div class="movie-fact">
+                                            <dt>کارگردان</dt>
+                                            <dd>وس اندرسن</dd>
+                                        </div>
+
+                                        <div class="movie-fact">
+                                            <dt>بازیگران</dt>
+                                            <dd>رالف فاینز، تونی رولوری، اف. موری آبراهام</dd>
+                                        </div>
+
+                                        <div class="movie-fact">
+                                            <dt>کشور تولید</dt>
+                                            <dd>آمریکا و آلمان</dd>
+                                        </div>
+
+                                        <div class="movie-fact">
+                                            <dt>مدت‌زمان</dt>
+                                            <dd>۱۰۰ دقیقه</dd>
+                                        </div>
+
+                                        <div class="movie-fact">
+                                            <dt>حال‌وهوا</dt>
+                                            <dd>شاد، آرام و متعادل</dd>
+                                        </div>
+                                    </dl>
+                                    <div class="movie-synopsis">
+                                        <strong>خلاصهٔ داستان</strong>
+                                        <p>
+                                            گوستاو، سرپیشخدمت مشهور یک هتل اروپایی، با زیرو، پسربچهٔ لابی که
+                                            به دوست و همراه او تبدیل می‌شود، وارد ماجرایی پیچیده می‌شود.
+                                            ناپدیدشدن یک نقاشی ارزشمند و دعوا بر سر یک ثروت خانوادگی،
+                                            آن‌ها را درگیر مجموعه‌ای از اتفاقات غیرمنتظره می‌کند.
+                                        </p>
+                                    </div>
+                                </details>
+                            </div>
+                        </article>
+
+                        <article class="movie-card" id="movie-the-intouchables" data-movie-id="2"
+                            data-moods="sad neutral">
+                            <div class="movie-poster-container">
+                                <img src="images/posters/intouchables.webp"
+                                    alt="پوستر فیلم دست‌نیافتنی‌ها (The Intouchables)" loading="lazy" width="360"
+                                    height="540" decoding="async">
+                                <span class="movie-badge">
+                                    <span aria-hidden="true">⭐ </span>
+                                    ۸٫۵
+                                    <span class="visually-hidden"> از ۱۰؛ امتیاز نمونه</span>
+                                </span>
+                            </div>
+                            <div class="movie-info">
+                                <h3 class="movie-title-fa">دست‌نیافتنی‌ها</h3>
+                                <p class="movie-title-en" lang="en">The Intouchables (2011)</p>
+                                <p class="movie-genres">کمدی • درام</p>
+                                <details class="movie-details">
+                                    <summary>اطلاعات فیلم</summary>
+
+                                    <dl class="movie-facts">
+                                        <div class="movie-fact">
+                                            <dt>کارگردانان</dt>
+                                            <dd>اریک تولدانو، الیویه ناکاش</dd>
+                                        </div>
+
+                                        <div class="movie-fact">
+                                            <dt>بازیگران</dt>
+                                            <dd>فرانسوا کلوزه، عمر سی، آن لو نی</dd>
+                                        </div>
+
+                                        <div class="movie-fact">
+                                            <dt>کشور تولید</dt>
+                                            <dd>فرانسه</dd>
+                                        </div>
+
+                                        <div class="movie-fact">
+                                            <dt>مدت‌زمان</dt>
+                                            <dd>۱۱۲ دقیقه</dd>
+                                        </div>
+
+                                        <div class="movie-fact">
+                                            <dt>حال‌وهوا</dt>
+                                            <dd>احساسی، آرام و متعادل</dd>
+                                        </div>
+                                    </dl>
+                                    <div class="movie-synopsis">
+                                        <strong>خلاصهٔ داستان</strong>
+                                        <p>
+                                            فیلیپ پس از یک حادثه به مراقبت روزانه نیاز دارد و برای این کار دریس
+                                            را استخدام می‌کند؛ جوانی با گذشته‌ای متفاوت که در نگاه اول انتخاب
+                                            مناسبی برای این شغل به نظر نمی‌رسد. تفاوت شخصیت‌ها و سبک زندگی آن‌ها،
+                                            به شکل‌گیری رابطه‌ای غیرمنتظره میانشان منجر می‌شود.
+                                        </p>
+                                    </div>
+                                </details>
+                            </div>
+                        </article>
+
+                        <article class="movie-card" id="movie-coco" data-movie-id="8" data-moods="sad happy">
+                            <div class="movie-poster-container">
+                                <img src="images/posters/coco.webp" alt="پوستر فیلم کوکو (Coco)" loading="lazy"
+                                    width="500" height="750" decoding="async">
+                                <span class="movie-badge">
+                                    <span aria-hidden="true">⭐ </span>
+                                    ۸٫۴
+                                    <span class="visually-hidden"> از ۱۰؛ امتیاز نمونه</span>
+                                </span>
+                            </div>
+                            <div class="movie-info">
+                                <h3 class="movie-title-fa">کوکو</h3>
+                                <p class="movie-title-en" lang="en">Coco (2017)</p>
+                                <p class="movie-genres">پویانمایی • موسیقی</p>
+                                <details class="movie-details">
+                                    <summary>اطلاعات فیلم</summary>
+
+                                    <dl class="movie-facts">
+                                        <div class="movie-fact">
+                                            <dt>کارگردان</dt>
+                                            <dd>لی آنکریچ</dd>
+                                        </div>
+
+                                        <div class="movie-fact">
+                                            <dt>صداپیشگان</dt>
+                                            <dd>آنتونی گونزالس، گائل گارسیا برنال، بنجامین برت</dd>
+                                        </div>
+
+                                        <div class="movie-fact">
+                                            <dt>کشور تولید</dt>
+                                            <dd>آمریکا</dd>
+                                        </div>
+
+                                        <div class="movie-fact">
+                                            <dt>مدت‌زمان</dt>
+                                            <dd>۱۰۵ دقیقه</dd>
+                                        </div>
+
+                                        <div class="movie-fact">
+                                            <dt>حال‌وهوا</dt>
+                                            <dd>احساسی، شاد</dd>
+                                        </div>
+                                    </dl>
+                                    <div class="movie-synopsis">
+                                        <strong>خلاصهٔ داستان</strong>
+                                        <p>
+                                            میگل پسری عاشق موسیقی است، اما خانواده‌اش با موسیقی مخالف‌اند.
+                                            او در جریان ماجرایی شگفت‌انگیز وارد سرزمین مردگان می‌شود و از هکتور
+                                            کمک می‌گیرد تا رازهایی دربارهٔ خانواده، گذشته و ریشه‌های خودش
+                                            کشف کند.
+                                        </p>
+                                    </div>
+                                </details>
+                            </div>
+                        </article>
+
+                        <article class="movie-card" id="movie-up" data-movie-id="3" data-moods="sad happy">
+                            <div class="movie-poster-container">
+                                <img src="images/posters/up.webp" alt="پوستر فیلم بالا (Up، ۲۰۰۹)" width="800"
+                                    height="1186" loading="lazy" decoding="async">
+
+                                <span class="movie-badge">
+                                    <span aria-hidden="true">⭐ </span>
+                                    ۸٫۳
+                                    <span class="visually-hidden"> از ۱۰؛ امتیاز نمونه</span>
+                                </span>
+                            </div>
+                            <div class="movie-info">
+                                <h3 class="movie-title-fa">بالا</h3>
+                                <p class="movie-title-en" lang="en">Up (2009)</p>
+                                <p class="movie-genres">پویانمایی • ماجراجویی</p>
+                                <details class="movie-details">
+                                    <summary>اطلاعات فیلم</summary>
+
+                                    <dl class="movie-facts">
+                                        <div class="movie-fact">
+                                            <dt>کارگردان</dt>
+                                            <dd>پیت داکتر</dd>
+                                        </div>
+
+                                        <div class="movie-fact">
+                                            <dt>صداپیشگان</dt>
+                                            <dd>ادوارد اَسنر، کریستوفر پلامر، جردن ناگای</dd>
+                                        </div>
+
+                                        <div class="movie-fact">
+                                            <dt>کشور تولید</dt>
+                                            <dd>آمریکا</dd>
+                                        </div>
+
+                                        <div class="movie-fact">
+                                            <dt>مدت‌زمان</dt>
+                                            <dd>۱۰۱ دقیقه</dd>
+                                        </div>
+
+                                        <div class="movie-fact">
+                                            <dt>حال‌وهوا</dt>
+                                            <dd>احساسی، شاد</dd>
+                                        </div>
+                                    </dl>
+                                    <div class="movie-synopsis">
+                                        <strong>خلاصهٔ داستان</strong>
+                                        <p>
+                                            کارل، مردی بازنشسته که همیشه رؤیای سفر به آمریکای جنوبی را داشته،
+                                            خانه‌اش را با هزاران بادکنک به پرواز درمی‌آورد. اما با پیدا شدن
+                                            راسل، پسربچهٔ پرانرژی و سمجی که ناخواسته همراه او شده، سفرش به
+                                            ماجرایی بسیار متفاوت تبدیل می‌شود.
+                                        </p>
+                                    </div>
+                                </details>
+                            </div>
+                        </article>
+
+                        <article class="movie-card" id="movie-paddington-2" data-movie-id="9" data-moods="sad angry">
+                            <div class="movie-poster-container">
+                                <img src="images/posters/paddington-2.webp"
+                                    alt="پوستر فیلم پدینگتون ۲ (Paddington 2، ۲۰۱۷)" width="800" height="1185"
+                                    loading="lazy" decoding="async">
+
+                                <span class="movie-badge">
+                                    <span aria-hidden="true">⭐ </span>
+                                    ۷٫۸
+                                    <span class="visually-hidden"> از ۱۰؛ امتیاز نمونه</span>
+                                </span>
+                            </div>
+                            <div class="movie-info">
+                                <h3 class="movie-title-fa">پدینگتون ۲</h3>
+                                <p class="movie-title-en" lang="en">Paddington 2 (2017)</p>
+                                <p class="movie-genres">کمدی • خانوادگی</p>
+                                <details class="movie-details">
+                                    <summary>اطلاعات فیلم</summary>
+
+                                    <dl class="movie-facts">
+                                        <div class="movie-fact">
+                                            <dt>کارگردان</dt>
+                                            <dd>پل کینگ</dd>
+                                        </div>
+
+                                        <div class="movie-fact">
+                                            <dt>بازیگران</dt>
+                                            <dd>هیو بونویل، سالی هاوکینز، برندان گلیسون</dd>
+                                        </div>
+
+                                        <div class="movie-fact">
+                                            <dt>کشورهای تولید</dt>
+                                            <dd>فرانسه، بریتانیا و لوکزامبورگ</dd>
+                                        </div>
+
+                                        <div class="movie-fact">
+                                            <dt>مدت‌زمان</dt>
+                                            <dd>۱۰۳ دقیقه</dd>
+                                        </div>
+
+                                        <div class="movie-fact">
+                                            <dt>حال‌وهوا</dt>
+                                            <dd>احساسی، پرهیجان و چالش‌برانگیز</dd>
+                                        </div>
+                                    </dl>
+                                    <div class="movie-synopsis">
+                                        <strong>خلاصهٔ داستان</strong>
+                                        <p>
+                                            پدینگتون می‌خواهد برای صدمین سالگرد تولد عمه‌اش هدیه‌ای ویژه پیدا کند
+                                            و برای خرید آن سراغ کارهای مختلف می‌رود. اما وقتی کتابی کمیاب
+                                            ناپدید می‌شود و پدینگتون به دردسر می‌افتد، خانوادهٔ براون تلاش
+                                            می‌کنند حقیقت ماجرا را پیدا کنند.
+                                        </p>
+                                    </div>
+                                </details>
+                            </div>
+                        </article>
+
+                        <article class="movie-card" id="movie-mad-max-fury-road" data-movie-id="10" data-moods="angry">
+                            <div class="movie-poster-container">
+                                <img src="images/posters/mad-max-fury-road.webp"
+                                    alt="پوستر فیلم مکس دیوانه: جاده خشم (Mad Max: Fury Road، ۲۰۱۵)" width="800"
+                                    height="1200" loading="lazy" decoding="async">
+
+                                <span class="movie-badge">
+                                    <span aria-hidden="true">⭐ </span>
+                                    ۸٫۱
+                                    <span class="visually-hidden"> از ۱۰؛ امتیاز نمونه</span>
+                                </span>
+
+
+                            </div>
+                            <div class="movie-info">
+                                <h3 class="movie-title-fa">مکس دیوانه: جاده خشم</h3>
+                                <p class="movie-title-en" lang="en">Mad Max: Fury Road (2015)</p>
+                                <p class="movie-genres">اکشن</p>
+                                <details class="movie-details">
+                                    <summary>اطلاعات فیلم</summary>
+
+                                    <dl class="movie-facts">
+                                        <div class="movie-fact">
+                                            <dt>کارگردان</dt>
+                                            <dd>جورج میلر</dd>
+                                        </div>
+
+                                        <div class="movie-fact">
+                                            <dt>بازیگران</dt>
+                                            <dd>تام هاردی، شارلیز ترون، نیکلاس هولت</dd>
+                                        </div>
+
+                                        <div class="movie-fact">
+                                            <dt>کشورهای تولید</dt>
+                                            <dd>آمریکا و استرالیا</dd>
+                                        </div>
+
+                                        <div class="movie-fact">
+                                            <dt>مدت‌زمان</dt>
+                                            <dd>۱۲۰ دقیقه</dd>
+                                        </div>
+
+                                        <div class="movie-fact">
+                                            <dt>حال‌وهوا</dt>
+                                            <dd>پرهیجان و چالش‌برانگیز</dd>
+                                        </div>
+                                    </dl>
+                                    <div class="movie-synopsis">
+                                        <strong>خلاصهٔ داستان</strong>
+                                        <p>
+                                            در جهانی ویران و بیابانی، مکس تلاش می‌کند تنها زنده بماند؛ اما
+                                            سرنوشت او را به فیوریوسا و گروهی از فراریان می‌رساند که از سلطهٔ
+                                            ایمورتان جو می‌گریزند. تعقیبی نفس‌گیر در دل بیابان آغاز می‌شود
+                                            که هیچ‌کس در آن فرصت زیادی برای اشتباه ندارد.
+                                        </p>
+                                    </div>
+                                </details>
+                            </div>
+                        </article>
+
+                        <article class="movie-card" id="movie-zootopia" data-movie-id="16" data-moods="happy angry">
+                            <div class="movie-poster-container">
+                                <img src="images/posters/zootopia.webp" alt="پوستر فیلم زوتوپیا (Zootopia، ۲۰۱۶)"
+                                    width="800" height="1200" loading="lazy" decoding="async">
+
+                                <span class="movie-badge">
+                                    <span aria-hidden="true">⭐ </span>
+                                    ۸٫۰
+                                    <span class="visually-hidden"> از ۱۰؛ امتیاز نمونه</span>
+                                </span>
+
+
+                            </div>
+                            <div class="movie-info">
+                                <h3 class="movie-title-fa">زوتوپیا</h3>
+                                <p class="movie-title-en" lang="en">Zootopia (2016)</p>
+                                <p class="movie-genres">پویانمایی • کمدی</p>
+                                <details class="movie-details">
+                                    <summary>اطلاعات فیلم</summary>
+
+                                    <dl class="movie-facts">
+                                        <div class="movie-fact">
+                                            <dt>کارگردانان</dt>
+                                            <dd>بایرون هاوارد، ریچ مور</dd>
+                                        </div>
+
+                                        <div class="movie-fact">
+                                            <dt>صداپیشگان</dt>
+                                            <dd>جینیفر گودوین، جیسون بیتمن، ادریس البا</dd>
+                                        </div>
+
+                                        <div class="movie-fact">
+                                            <dt>کشور تولید</dt>
+                                            <dd>آمریکا</dd>
+                                        </div>
+
+                                        <div class="movie-fact">
+                                            <dt>مدت‌زمان</dt>
+                                            <dd>۱۰۸ دقیقه</dd>
+                                        </div>
+
+                                        <div class="movie-fact">
+                                            <dt>حال‌وهوا</dt>
+                                            <dd>شاد، پرهیجان و چالش‌برانگیز</dd>
+                                        </div>
+                                    </dl>
+                                    <div class="movie-synopsis">
+                                        <strong>خلاصهٔ داستان</strong>
+                                        <p>
+                                            جودی هاپس، خرگوشی که به نخستین افسر پلیس هم‌نوعانش در زوتوپیا تبدیل
+                                            شده، می‌خواهد توانایی‌هایش را ثابت کند. او برای حل پرونده‌ای مرموز
+                                            مجبور می‌شود با نیک وایلد، روباهی کلاهبردار و خوش‌زبان، همکاری کند؛
+                                            همکاری‌ای که خیلی زود از یک پروندهٔ معمولی پیچیده‌تر می‌شود.
+                                        </p>
+                                    </div>
+                                </details>
+                            </div>
+                        </article>
+
+                        <article class="movie-card" id="movie-soul" data-movie-id="21" data-moods="sad neutral">
+                            <div class="movie-poster-container">
+                                <img src="images/posters/soul.webp" alt="پوستر فیلم روح (Soul، ۲۰۲۰)" width="800"
+                                    height="1200" loading="lazy" decoding="async">
+
+                                <span class="movie-badge">
+                                    <span aria-hidden="true">⭐ </span>
+                                    ۸٫۰
+                                    <span class="visually-hidden"> از ۱۰؛ امتیاز نمونه</span>
+                                </span>
+                            </div>
+                            <div class="movie-info">
+                                <h3 class="movie-title-fa">روح</h3>
+                                <p class="movie-title-en" lang="en">Soul (2020)</p>
+                                <p class="movie-genres">پویانمایی • درام</p>
+                                <details class="movie-details">
+                                    <summary>اطلاعات فیلم</summary>
+
+                                    <dl class="movie-facts">
+                                        <div class="movie-fact">
+                                            <dt>کارگردان</dt>
+                                            <dd>پیت داکتر</dd>
+                                        </div>
+
+                                        <div class="movie-fact">
+                                            <dt>صداپیشگان</dt>
+                                            <dd>جیمی فاکس، تینا فی، گراهام نورتون</dd>
+                                        </div>
+
+                                        <div class="movie-fact">
+                                            <dt>کشور تولید</dt>
+                                            <dd>آمریکا</dd>
+                                        </div>
+
+                                        <div class="movie-fact">
+                                            <dt>مدت‌زمان</dt>
+                                            <dd>۱۰۱ دقیقه</dd>
+                                        </div>
+
+                                        <div class="movie-fact">
+                                            <dt>حال‌وهوا</dt>
+                                            <dd>احساسی، آرام و متعادل</dd>
+                                        </div>
+                                    </dl>
+                                    <div class="movie-synopsis">
+                                        <strong>خلاصهٔ داستان</strong>
+                                        <p>
+                                            جو گاردنر، معلم موسیقی‌ای که رؤیای اجرای جَز روی صحنه را دارد،
+                                            بالاخره به فرصتی مهم نزدیک می‌شود؛ اما اتفاقی غیرمنتظره او را
+                                            به دنیایی عجیب می‌برد. آنجا با روحی به نام ۲۲ همراه می‌شود و
+                                            برای بازگشت به زندگی، مسیر تازه‌ای را تجربه می‌کند.
+                                        </p>
+                                    </div>
+                                </details>
+                            </div>
+                        </article>
+
+                        <article class="movie-card" id="movie-john-wick" data-movie-id="22" data-moods="angry">
+                            <div class="movie-poster-container">
+                                <img src="images/posters/john-wick.webp" alt="پوستر فیلم جان ویک (John Wick، ۲۰۱۴)"
+                                    width="800" height="1126" loading="lazy" decoding="async">
+
+                                <span class="movie-badge">
+                                    <span aria-hidden="true">⭐ </span>
+                                    ۷٫۴
+                                    <span class="visually-hidden"> از ۱۰؛ امتیاز نمونه</span>
+                                </span>
+                            </div>
+                            <div class="movie-info">
+                                <h3 class="movie-title-fa">جان ویک</h3>
+                                <p class="movie-title-en" lang="en">John Wick (2014)</p>
+                                <p class="movie-genres">اکشن</p>
+                                <details class="movie-details">
+                                    <summary>اطلاعات فیلم</summary>
+
+                                    <dl class="movie-facts">
+                                        <div class="movie-fact">
+                                            <dt>کارگردان</dt>
+                                            <dd>چد استاهلسکی</dd>
+                                        </div>
+
+                                        <div class="movie-fact">
+                                            <dt>بازیگران</dt>
+                                            <dd>کیانو ریوز، مایکل نیکویست، آلفی آلن</dd>
+                                        </div>
+
+                                        <div class="movie-fact">
+                                            <dt>کشور تولید</dt>
+                                            <dd>آمریکا</dd>
+                                        </div>
+
+                                        <div class="movie-fact">
+                                            <dt>مدت‌زمان</dt>
+                                            <dd>۱۰۱ دقیقه</dd>
+                                        </div>
+
+                                        <div class="movie-fact">
+                                            <dt>حال‌وهوا</dt>
+                                            <dd>پرهیجان و چالش‌برانگیز</dd>
+                                        </div>
+                                    </dl>
+                                    <div class="movie-synopsis">
+                                        <strong>خلاصهٔ داستان</strong>
+                                        <p>
+                                            جان ویک که پس از کنارگذاشتن گذشتهٔ خطرناکش به دنبال زندگی آرامی است،
+                                            با ورود گروهی خلافکار دوباره درگیر دنیای خشونت‌بار زیرزمینی می‌شود.
+                                            او برای روبه‌روشدن با کسانی که زندگی‌اش را به هم ریخته‌اند، ناچار
+                                            است مهارت‌هایی را به کار بگیرد که مدت‌ها کنار گذاشته بود.
+                                        </p>
+                                    </div>
+                                </details>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+    <footer class="site-footer">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <h3>سینمود (Cinemood)</h3>
+                <p>پروژه‌ای آموزشی برای کشف آثار سینمایی بر اساس حال‌وهوا؛ پیاده‌سازی‌شده با HTML5 و CSS3 خالص.</p>
+            </div>
+            <div class="footer-links">
+                <h4>دسترسی سریع</h4>
+                <ul>
+                    <li><a href="index.html">صفحه اصلی</a></li>
+                    <li><a href="movies.html">آرشیو فیلم‌ها</a></li>
+                    <li><a href="about.html">درباره ما</a></li>
+                </ul>
+            </div>
+            <div class="footer-links">
+                <h4>فناوری‌ها</h4>
+                <ul>
+                    <li><span>HTML5 معنایی</span></li>
+                    <li><span>CSS Grid و Flexbox</span></li>
+                    <li><span>فیلتر CSS-only</span></li>
+                </ul>
+            </div>
+        </div>
+        <div class="container footer-bottom">
+            <p>© ۱۴۰۵ — پروژه آموزشی سینمود</p>
+            <span>نسخهٔ Web 1 · بدون JavaScript</span>
+        </div>
+    </footer>
+</body>
+
+</html>

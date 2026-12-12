@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="دربارهٔ ایده، هویت بصری و محدودیت‌های آموزشی پروژهٔ سینمود.">
+    <meta name="theme-color" content="#06070B">
+    <title>سینمود | درباره پروژه</title>
+    <link rel="preload" href="fonts/vazirmatn-variable.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <a class="skip-link" href="#main-content">پرش به محتوای اصلی</a>
+    <div class="ambient-glow-bg" aria-hidden="true"></div>
+
+    <header class="site-header">
+        <div class="container header-container">
+            <a href="index.html" class="logo" aria-label="سینمود، صفحه اصلی">
+                <img src="images/brand/cinemoodlogo1_result.webp" alt="لوگوی سینمود" class="logo-img" width="396"
+                    height="132">
+            </a>
+            <nav class="main-nav" aria-label="ناوبری اصلی">
+                <a href="index.html">صفحه اصلی</a>
+                <a href="movies.html">آرشیو فیلم‌ها</a>
+                <a href="about.html" class="active" aria-current="page">درباره ما</a>
+            </nav>
+        </div>
+    </header>
+    <main id="main-content" class="about-main" tabindex="-1">
+        <div class="container">
+            <article class="about-content-box">
+                <span class="hero-badge-lux"><span class="badge-pulse-dot" aria-hidden="true"></span> درباره
+                    پروژه</span>
+                <h1>فلسفه و هویت سینمود</h1>
+                <p>سینمود یک تجربهٔ وب آموزشی است که با هدف پیوند دادن حال‌وهوای کاربر به آثار سینمایی طراحی شده است.
+                    این نسخه بر مرور یک مجموعهٔ نمونه از فیلم‌ها تمرکز دارد.</p>
+
+
+                <div class="about-sections-grid">
+
+                    <section class="about-section-card">
+                        <h2>هویت بصری</h2>
+                        <p>
+                            زبان بصری سینمود سینمایی و مینیمال است: پس‌زمینهٔ تیره،
+                            سطوح مشخص، رنگ شاخص نیلی و افکت‌های نورانی محدود.
+                            افکت‌ها با CSS پیاده‌سازی شده‌اند تا سلسله‌مراتب بصری
+                            را تقویت کنند، نه اینکه توجه را از محتوا بگیرند.
+                        </p>
+                    </section>
+
+                    <section class="about-section-card">
+                        <h2>استانداردهای فنی Web 1</h2>
+                        <p>
+                            پروژه با HTML5 و CSS3 خالص ساخته شده است. چیدمان از
+                            Grid و Flexbox استفاده می‌کند و فیلتر آرشیو با پیوندهای
+                            HTML و انتخابگر CSS یعنی <code>:target</code> اجرا می‌شود.
+                            در این نسخه JavaScript، فریم‌ورک یا بک‌اند وجود ندارد.
+                        </p>
+                    </section>
+
+                    <section class="about-section-card">
+                        <h2>منطق دسته‌بندی حال‌وهوا</h2>
+                        <p>
+                            دسته‌بندی فیلم‌ها بر اساس حال‌وهوای غالب و تجربه‌ای که
+                            داستان، فضای روایی و ریتم فیلم ایجاد می‌کنند انجام شده است.
+                            این دسته‌بندی‌ها جنبهٔ تحریری و تفسیری دارند و قرار نیست
+                            احساس همهٔ مخاطبان را به یک شکل پیش‌بینی کنند.
+                        </p>
+                        <p>
+                            یک فیلم ممکن است هم‌زمان با چند حال‌وهوا تناسب داشته باشد.
+                            هدف این دسته‌بندی‌ها کمک به انتخاب فیلم متناسب با سلیقه و
+                            حال‌وهوای کاربر است، نه محدودکردن تجربهٔ تماشا به یک برچسب.
+                        </p>
+                    </section>
+
+                    <section class="about-section-card">
+                        <h2>محدودیت‌های نسخهٔ آموزشی</h2>
+                        <p>
+                            هر ۱۲ عنوان منتخب با پوستر محلی و فرمت WebP نمایش داده
+                            می‌شوند. امتیازها و دسته‌بندی‌های احساسی از داده‌های نمونه
+                            گرفته شده‌اند و خلاصهٔ داستان هر فیلم داخل بخش بازشوندهٔ
+                            «اطلاعات فیلم» قرار دارد.
+                        </p>
+                        <p>
+                            خبرنامه صرفاً پیش‌نمایش ظاهری است و داده‌ای ارسال یا ذخیره
+                            نمی‌کند. جست‌وجوی متنی، علاقه‌مندی ماندگار و دریافت خودکار
+                            داده‌های JSON نیز در محدودهٔ این نسخه قرار ندارند.
+                        </p>
+                    </section>
+
+                    <section class="about-section-card about-section-card-wide">
+                        <h2>منابع داده و دارایی‌ها</h2>
+                        <p>
+                            اطلاعات اصلی فیلم‌ها در فایل
+                            <code>data/movies_sample.json</code> نگهداری می‌شود تا
+                            عنوان‌ها، سال‌ها، ژانرها، امتیازها و حال‌وهواها قابل‌ردیابی
+                            باشند. آرشیو فعلی به‌صورت ثابت در HTML نوشته شده و داده‌ها
+                            را به‌طور خودکار از JSON بارگذاری نمی‌کند.
+                        </p>
+                        <p>
+                            پیش از انتشار عمومی پروژه، مجوز استفاده از پوسترهای تصویری
+                            باید بررسی شود.
+                        </p>
+                    </section>
+
+                </div>
+            </article>
+        </div>
+    </main>
+    <footer class="site-footer">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <h3>سینمود (Cinemood)</h3>
+                <p>پروژه‌ای آموزشی برای کشف آثار سینمایی بر اساس حال‌وهوا؛ پیاده‌سازی‌شده با HTML5 و CSS3 خالص.</p>
+            </div>
+            <div class="footer-links">
+                <h4>دسترسی سریع</h4>
+                <ul>
+                    <li><a href="index.html">صفحه اصلی</a></li>
+                    <li><a href="movies.html">آرشیو فیلم‌ها</a></li>
+                    <li><a href="about.html">درباره ما</a></li>
+                </ul>
+            </div>
+            <div class="footer-links">
+                <h4>فناوری‌ها</h4>
+                <ul>
+                    <li><span>HTML5 معنایی</span></li>
+                    <li><span>CSS Grid و Flexbox</span></li>
+                    <li><span>فیلتر CSS-only</span></li>
+                </ul>
+            </div>
+        </div>
+        <div class="container footer-bottom">
+            <p>© ۱۴۰۵ — پروژه آموزشی سینمود</p>
+            <span>نسخهٔ Web 1 · بدون JavaScript</span>
+        </div>
+    </footer>
+</body>
+
+</html>
